@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@vibe/spatial-core": "*",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^22.13.5",
